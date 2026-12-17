@@ -21,6 +21,17 @@
     - damian.d.moser@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: grok-cli
+  visiblename: grok-cli
+  version: 0.0.33
+  origversion: null
+  status: outdated
+  summary: AI agent CLI powered by Grok
+  maintainers:
+    - damian.d.moser@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: grok-cli
   visiblename: grok-cli
@@ -36,7 +47,7 @@
   subrepo: main
   binname: grok-cli
   visiblename: grok-cli
-  version: 1.0.92
+  version: 1.0.112
   origversion: null
   status: newest
   licenses:
