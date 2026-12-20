@@ -37,7 +37,7 @@ Total: **28,458** lines of code across **156** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,534 · **Forks**: 427 · **Open issues**: 134 · **Contributors**: 21
+- **Stars**: 3,535 · **Forks**: 427 · **Open issues**: 134 · **Contributors**: 21
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **28,458** lines of code across **156** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 13 | 1 | 7 | 0 |
-| 360d | 2025-12-23 | 26 | 77 | 17 | 55 | 19 | 105 |
-| last720d | 2024-12-28 | 49 | 114 | 17 | 114 | 20 | 173 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 3 | 0 | 2 | 0 |
+| last180d | 2026-06-23 | 0 | 0 | 13 | 1 | 5 | 0 |
+| 360d | 2025-12-25 | 26 | 77 | 17 | 55 | 19 | 105 |
+| last720d | 2024-12-30 | 49 | 114 | 17 | 114 | 20 | 173 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for grok-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:16:24Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:54:02Z._
