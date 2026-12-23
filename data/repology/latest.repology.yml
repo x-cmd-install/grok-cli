@@ -47,7 +47,7 @@
   subrepo: main
   binname: grok-cli
   visiblename: grok-cli
-  version: 1.0.112
+  version: 1.0.116
   origversion: null
   status: newest
   licenses:
