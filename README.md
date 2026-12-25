@@ -47,12 +47,12 @@ Total: **28,458** lines of code across **156** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 12 | 2 | 4 | 0 |
-| 360d | 2025-12-29 | 26 | 77 | 17 | 56 | 18 | 105 |
-| last720d | 2025-01-03 | 49 | 114 | 17 | 115 | 19 | 173 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 12 | 2 | 4 | 0 |
+| 360d | 2025-12-30 | 26 | 77 | 17 | 56 | 18 | 105 |
+| last720d | 2025-01-04 | 49 | 114 | 17 | 115 | 19 | 173 |
 
 ## Release assets
 
@@ -63,14 +63,6 @@ Total: **28,458** lines of code across **156** files in the top 5 languages.
 | [grok-linux-x64](https://github.com/superagent-ai/grok-cli/releases/download/grok-dev@1.1.7/grok-linux-x64) | 111.6 MiB | `other` |
 | [grok-windows-x64.exe](https://github.com/superagent-ai/grok-cli/releases/download/grok-dev@1.1.7/grok-windows-x64.exe) | 123.8 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/grok-cli). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.0.33` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for grok-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `grok-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -80,4 +72,4 @@ Install metadata for grok-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:54:52Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:03:15Z._
